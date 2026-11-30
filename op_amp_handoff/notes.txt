@@ -16,3 +16,5 @@ Notes for integration:
 - MIMCAP: Option B seemed to be the only one that worked with gf180mcuD, and required use of metal 4 or higher for the top metal.
   Sorry but I could not avoid this. I even tried using a MOSCAP but that fails LVS since klayout and xschem calculate the capacitances
   differently.
+
+- I am aware that I committed many files referring to MPW as MWP, just look past that...
