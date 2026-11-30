@@ -6,7 +6,7 @@ The aim of this project was to design a low power operational amplifier for tape
 2. Improved frequency metrics using the __[indirect compensation method](https://cmosedu.com/cmos1/bad_design/bad_design3/bad_design_3.htm)__ .
 3. Implement internal biasing, so the circuitry could bias itself from VDD.
 
-The latter point annoyed me greatly in coursework - the biasing was always left as this magical source that we didn't need to worry about.
+Due to lack of time, the biasing circuit was not layed out :(
 
 ## Specs
 - Supply voltage, 3v3
@@ -16,7 +16,5 @@ The latter point annoyed me greatly in coursework - the biasing was always left 
 - Offset voltage (input ref), 2mV. 
 
 All for nominal load capacitance of 10pF.
-
-**NOTE** The layout and ESD design is not done yet, so please don't take these as complete designs!
 
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
