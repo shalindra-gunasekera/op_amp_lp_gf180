@@ -1,0 +1,18 @@
+Notes for integration:
+
+### DRC ###
+
+- All violations are fill related, except for one error that insists the database unit must be 0.001 microns. 
+  I had designed with a db unit of 0.005 microns to avoid grid issues.
+
+### Connections ###
+
+- All pins are located at the top of the design.
+- Regular analog pins are connected to metal1 at the moment
+- Vcc and Ground are connected to metal4
+
+### Other ###
+
+- MIMCAP: Option B seemed to be the only one that worked with gf180mcuD, and required use of metal 4 or higher for the top metal.
+  Sorry but I could not avoid this. I even tried using a MOSCAP but that fails LVS since klayout and xschem calculate the capacitances
+  differently.
