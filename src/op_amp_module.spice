@@ -1,0 +1,34 @@
+** sch_path: /foss/designs/op_amp_lp/op_amp_module.sch
+.subckt op_amp_module Vcc Vb Vp Vo Vm GND
+*.PININFO Vcc:I GND:I Vp:I Vm:I Vb:I Vo:O
+M4 net3 net3 net4 GND nfet_03v3 L=0.3u W=3.14u nf=1
+M2 net3 Vim net1 Vcc pfet_03v3 L=0.3u W=5.6u nf=1
+M3 net2 net3 net5 GND nfet_03v3 L=0.3u W=3.14u nf=1
+M1 net2 Vip net1 Vcc pfet_03v3 L=0.3u W=5.6u nf=1
+M5 net1 Vbp Vcc Vcc pfet_03v3 L=0.3u W=24u nf=1
+M6 V2 Vbp Vcc Vcc pfet_03v3 L=0.3u W=24u nf=1
+M7 V2 net2 GND GND nfet_03v3 L=0.3u W=6.24u nf=1
+M10 net4 net4 GND GND nfet_03v3 L=0.3u W=3.14u nf=1
+M9 net5 net4 GND GND nfet_03v3 L=0.3u W=3.14u nf=1
+XC1 V2 net5 cap_mim_2f0fF c_width=22u c_length=22u
+XR3 Vip Vp GND npolyf_u r_width=5u r_length=10u
+D7 GND Vp diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D8 Vp Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D1 GND Vip diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D2 Vip Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+XR1 Vim Vm GND npolyf_u r_width=5u r_length=10u
+D3 GND Vm diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D4 Vm Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D5 GND Vim diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D6 Vim Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+XR2 Vbp Vb GND npolyf_u r_width=5u r_length=10u
+D9 GND Vb diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D10 Vb Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D11 GND Vbp diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D12 Vbp Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+XR4 Vo V2 GND npolyf_u r_width=5u r_length=10u
+D13 GND V2 diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D14 V2 Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D15 GND Vo diode_nd2ps_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+D16 Vo Vcc diode_pd2nw_03v3 area='1.19u * 40u ' pj='2*1.19u + 2*40u '
+.ends
