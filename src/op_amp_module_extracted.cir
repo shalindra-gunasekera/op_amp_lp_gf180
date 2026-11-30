@@ -1,0 +1,80 @@
+* Extracted by KLayout with GF180MCU LVS runset on : 01/12/2026 00:24
+
+* cell op_amp_module
+* pin GND
+* pin Vb
+* pin Vcc
+* pin Vm
+* pin Vo
+* pin Vp
+.SUBCKT op_amp_module GND Vb Vcc Vm Vo Vp
+* device instance $1 r0 *1 -8.68,-0.57 pfet_03v3
+M$1 Vcc \$13 \$3 Vcc pfet_03v3 L=0.3U W=24U AS=10.29P AD=10.29P PS=33.86U
++ PD=33.86U
+* device instance $2 r0 *1 -8.68,0.53 pfet_03v3
+M$2 \$11 \$13 Vcc Vcc pfet_03v3 L=0.3U W=24U AS=10.29P AD=10.29P PS=33.86U
++ PD=33.86U
+* device instance $9 r0 *1 4.8,-1.87 pfet_03v3
+M$9 \$11 \$9 \$7 Vcc pfet_03v3 L=0.3U W=5.6U AS=2.513P AD=2.513P PS=13.48U
++ PD=13.48U
+* device instance $10 r0 *1 4.8,-0.73 pfet_03v3
+M$10 \$8 \$12 \$11 Vcc pfet_03v3 L=0.3U W=5.6U AS=2.513P AD=2.513P PS=13.48U
++ PD=13.48U
+* device instance $33 r0 *1 7.815,-22.625 nfet_03v3
+M$33 GND \$2 \$2 GND nfet_03v3 L=0.3U W=3.14U AS=1.9154P AD=1.9154P PS=8.72U
++ PD=8.72U
+* device instance $34 r0 *1 7.815,-25.645 nfet_03v3
+M$34 \$4 \$2 GND GND nfet_03v3 L=0.3U W=3.14U AS=1.9154P AD=1.9154P PS=8.72U
++ PD=8.72U
+* device instance $37 r0 *1 7.835,-10.88 nfet_03v3
+M$37 \$2 \$7 \$7 GND nfet_03v3 L=0.3U W=3.14U AS=1.9154P AD=1.9154P PS=8.72U
++ PD=8.72U
+* device instance $39 r0 *1 -10.525,-16.07 nfet_03v3
+M$39 GND \$8 \$3 GND nfet_03v3 L=0.3U W=6.24U AS=2.8548P AD=2.8548P PS=11.46U
++ PD=11.46U
+* device instance $43 r0 *1 7.835,-13.9 nfet_03v3
+M$43 \$8 \$7 \$4 GND nfet_03v3 L=0.3U W=3.14U AS=1.9154P AD=1.9154P PS=8.72U
++ PD=8.72U
+* device instance $45 r180 *1 -48.315,167.22 npolyf_u
+R$45 \$3 Vo GND 620 npolyf_u L=10U W=5U
+* device instance $46 r180 *1 19.64,167.22 npolyf_u
+R$46 \$9 Vm GND 620 npolyf_u L=10U W=5U
+* device instance $47 m0 *1 46.025,167.22 npolyf_u
+R$47 \$12 Vp GND 620 npolyf_u L=10U W=5U
+* device instance $48 m0 *1 -19.93,167.22 npolyf_u
+R$48 \$13 Vb GND 620 npolyf_u L=10U W=5U
+* device instance $49 r180 *1 -45.51,137.785 diode_nd2ps_03v3
+D$49 GND \$3 diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $50 r180 *1 22.445,137.785 diode_nd2ps_03v3
+D$50 GND \$9 diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $51 m0 *1 43.22,137.785 diode_nd2ps_03v3
+D$51 GND \$12 diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $52 m0 *1 -22.735,137.785 diode_nd2ps_03v3
+D$52 GND \$13 diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $53 m90 *1 -45.51,196.655 diode_nd2ps_03v3
+D$53 GND Vo diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $54 r0 *1 -22.735,196.655 diode_nd2ps_03v3
+D$54 GND Vb diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $55 m90 *1 22.445,196.655 diode_nd2ps_03v3
+D$55 GND Vm diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $56 r0 *1 43.22,196.655 diode_nd2ps_03v3
+D$56 GND Vp diode_nd2ps_03v3 A=47.6P P=82.38U
+* device instance $57 r0 *1 -51.56,137.99 diode_pd2nw_03v3
+D$57 \$3 Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $58 r0 *1 16.395,137.99 diode_pd2nw_03v3
+D$58 \$9 Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $59 m90 *1 49.27,137.99 diode_pd2nw_03v3
+D$59 \$12 Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $60 m90 *1 -16.685,137.99 diode_pd2nw_03v3
+D$60 \$13 Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $61 m0 *1 -51.56,196.45 diode_pd2nw_03v3
+D$61 Vo Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $62 m0 *1 16.395,196.45 diode_pd2nw_03v3
+D$62 Vm Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $63 r180 *1 -16.685,196.45 diode_pd2nw_03v3
+D$63 Vb Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $64 r180 *1 49.27,196.45 diode_pd2nw_03v3
+D$64 Vp Vcc diode_pd2nw_03v3 A=47.6P P=82.38U
+* device instance $65 r0 *1 -15.785,-33.6 cap_mim_2f0fF
+C$65 \$4 \$3 9.68e-13 cap_mim_2f0fF A=484P P=88U
+.ENDS op_amp_module

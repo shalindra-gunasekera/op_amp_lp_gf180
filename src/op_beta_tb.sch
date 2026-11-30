@@ -5,7 +5,6 @@ V {}
 S {}
 F {}
 E {}
-T {Credit to Torsten Lehmann for the Generic Style Op Amp Test Bench} 160 260 0 0 0.15 0.15 {}
 T {*stepped AC response code 
 *(copy to code shown and uncomment)
 *compose rin_vec values 1k 10k 100k
@@ -56,7 +55,6 @@ N -150 -110 -150 -100 {lab=Vim}
 N -110 -40 -110 -30 {lab=#net1}
 N -150 -30 -130 -30 {lab=#net1}
 N -60 -40 40 -40 {lab=Vim}
-N -50 170 -50 180 {lab=GND}
 N 90 -140 100 -140 {lab=Vo}
 N 20 -90 20 -80 {lab=GND}
 N -50 -320 -10 -320 {lab=#net2}
@@ -134,7 +132,7 @@ device=resistor
 m=1}
 C {vsource.sym} -130 20 0 0 {name=V3 value="dc=1.65" savecurrent=false}
 C {lab_wire.sym} -110 -120 0 0 {name=p1 sig_type=std_logic lab=Vim}
-C {title.sym} -330 250 0 0 {name=l10 author="Shalindra Gunasekera"}
+C {title.sym} -390 280 0 0 {name=l10 author="Shalindra Gunasekera"}
 C {gnd.sym} -130 80 0 0 {name=l11 lab=GND}
 C {capa.sym} -110 -70 0 0 {name=C2
 m=1
@@ -168,6 +166,5 @@ value="
 * .lib $::180MCU_MODELS/sm141064.ngspice res_statistical
 "}
 C {beta_mul_SC_module.sym} -120 -290 0 0 {name=x2}
-C {gnd.sym} -50 180 0 0 {name=l4 lab=GND}
 C {vdd.sym} -210 -350 0 0 {name=l7 lab=VDD}
 C {gnd.sym} -210 -230 0 0 {name=l12 lab=GND}
