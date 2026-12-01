@@ -26,7 +26,7 @@ Due to lack of time, the biasing circuit was not layed out :(
 
 ### Core OTA
 
-![ota_schem](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/src/docs/op_amp_module.png "OTA schematic")
+![ota_schem](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "OTA schematic")
 
 ### ESD network
 
