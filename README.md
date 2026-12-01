@@ -10,13 +10,13 @@ The aim of this project was to design a low power operational amplifier for tape
 
 Due to lack of time, the biasing circuit was not layed out :(
 
-## Specs$^1$
+## Specs $^1$ 
 | Metric | Target | Simulation |
 | --- | --- | --- |
 | Supply (V) | 3v3 | - |
 | GBW (MHz) | 1 | 5.6 |
 | SR (V/us) | >2 | - |
-| Vos$^2$ (mV) | 2 | 11 |
+| Vos $^2$ (mV) | 2 | 11 |
 | Pwr. con (uW) | 100 | - |
 
 1. All for nominal load capacitance of 10pF.
