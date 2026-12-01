@@ -15,10 +15,10 @@ Due to lack of time, the biasing circuit was not layed out :(
 | Supply (V) | 3v3 | - |
 | GBW (MHz) | 1 | 5.6 |
 | SR (V/us) | >2 | - |
-| Vos^1 (mV) | 2 | 11 |
+| Vos (mV) | 2 | 11 |
 | Pwr. con (uW) | 100 | - |
 
 All for nominal load capacitance of 10pF.
-1. Input refered. And yes the design got nowhere near this...
+Vos is input refered. And yes the design got nowhere near this...
 
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
