@@ -34,7 +34,7 @@ Due to lack of time, the biasing circuit was not layed out :(
 
 ### Modified Beta Multiplier
 This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on biasing circuits
-![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module "OTA schematic")
+![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "OTA schematic")
 
 ## Final Notes
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
