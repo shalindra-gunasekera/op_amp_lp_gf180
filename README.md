@@ -19,9 +19,9 @@ Due to lack of time, the biasing circuit was not layed out :(
 | Vos [^2] (mV) | 2 | 11 |
 | Pwr. con (uW) [^3] | 100 | - |
 
-[^1] All for nominal load capacitance of 10pF.
-[^2] Vos is input refered. And yes the design got nowhere near this...
-[^3] Power consumption, not including biasing circuitry. Target with biasing circuitry is 250 $\mu W$ .
+[^1]: All for nominal load capacitance of 10pF.
+[^2]: Vos is input refered. And yes the design got nowhere near this...
+[^3]: Power consumption, not including biasing circuitry. Target with biasing circuitry is 250 $\mu W$ .
 
 ## Design
 
