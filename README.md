@@ -37,10 +37,18 @@ This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on bias
 ![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "Current Source")
 
 ## Simulation and Results
-
+Results coming soon, I promise I did simulation before layout.
 ### Testbench
 Likely that this image will be too small...
 ![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/op_beta_tb.png "Testbench")
+
+## Appendix
+### A - Useful Design Resources
+
+For now just a list
+- Any basic analog design book, I used Johns and Martin which probably isn't as rigourous as other books but great otherwise
+- __[The PDK of course](https://gf180mcu-pdk.readthedocs.io/en/latest/physical_verification/design_man.html)__. Note that the bulk of the design rules (sections 7.X) are hidden from the table of contents, you'll need to search a particular layer to get the dimension rules.v
+- GmId slides and presentation by Boris Murmann
 
 ## Final Notes
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
