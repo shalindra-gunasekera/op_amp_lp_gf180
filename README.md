@@ -25,15 +25,16 @@ Due to lack of time, the biasing circuit was not layed out :(
 ## Design
 
 ### Core OTA
-
+Width choices coming soon
 ![ota_schem](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/op_amp_module.png "OTA schematic")
 
 ### ESD network
+I am well aware that this ESD network is likely insufficient, but design of the ESD network risked this project becoming design of said network, with an op amp on the side.
 
 ![esd cell](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/esd_demo.png "OTA schematic")
 
 ### Modified Beta Multiplier
-This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on biasing circuits
+This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on biasing circuits. The $ \frac{W}{L} $ ratios were teaked until the target bias current was achived.
 ![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "OTA schematic")
 
 ## Final Notes
