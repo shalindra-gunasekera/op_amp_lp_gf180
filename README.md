@@ -49,6 +49,8 @@ For now just a list
 - Any basic analog design book, I used Johns and Martin which probably isn't as rigourous as other books but great otherwise
 - __[The PDK of course](https://gf180mcu-pdk.readthedocs.io/en/latest/physical_verification/design_man.html)__. Note that the bulk of the design rules (sections 7.X) are hidden from the table of contents, you'll need to search a particular layer to get the dimension rules.v
 - GmId slides and presentation by Boris Murmann
+- R Baker' CMOS Circuit Design, Layout, and Simulation book and website, especially for exposure to indirect compensation, biasing strategies, and giving better context to the layouts seen in other resources.
+- IC Mask Design by Christopher Saint and Judy Saint. Provides useful layout techniques but need an analog book to give more context (e.g there are no explicit designs on foundational blocks like diff pairs, you'll need Baker for that). Otherwise a very wholesome book with much encouragement scattered along the way.
 
 ## Final Notes
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
