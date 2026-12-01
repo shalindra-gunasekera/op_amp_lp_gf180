@@ -16,7 +16,7 @@ Due to lack of time, the biasing circuit was not layed out :(
 | GBW (MHz) | 1 | 5.6 |
 | SR (V/us) | >2 | - |
 | Vos^1 (mV) | 2 | 11 |
-| Pwr. con (uW) | 100 | --- |
+| Pwr. con (uW) | 100 | - |
 
 All for nominal load capacitance of 10pF.
 1. Input refered. And yes the design got nowhere near this...
