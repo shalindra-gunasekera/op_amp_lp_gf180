@@ -12,6 +12,7 @@ Due to lack of time, the biasing circuit was not layed out :(
 
 ## Specs
 | Metric | Target | Simulation |
+| --- | --- | --- |
 | Supply (V) | 3v3 | - |
 | GBW (MHz) | 1 | 5.6 |
 | SR (V/us) | >2 | - |
