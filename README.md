@@ -1,5 +1,7 @@
 # Low Power Op Amp Design in Global Foundaries 180nm Process
 
+**I want to make it very clear that this projects is anything but exemplar. Although the device works in simulation, many of the design choices were not wise. If anything, this repo should act as an account of a first time design.**
+
 The aim of this project was to design a low power operational amplifier for tapeout on a MPW run by wafer.space . To build on op amps designed in coursework, I aimed to increase the difficulty in three main ways
 
 1. As the design is aimed for low power applications, this called for **design via the gm/Id method**
@@ -9,11 +11,19 @@ The aim of this project was to design a low power operational amplifier for tape
 Due to lack of time, the biasing circuit was not layed out :(
 
 ## Specs
-- Supply voltage, 3v3
-- GBW, 1MHz
-- Slew rate, >2V/us
-- Power consumption, <250uW
-- Offset voltage (input ref), 2mV. 
+| --- | --- | --- |
+| Metric | Target | Simulation |
+| --- | --- | --- |
+| Supply (V) | 3v3 | - |
+| --- | --- | --- |
+| GBW (MHz) | 1 | 5.6 |
+| --- | --- | --- |
+| SR (V/us) | >2 | - |
+| --- | --- | --- |
+| Vos (i.r, mV) | 2 | 11 |
+| --- | --- | --- |
+| Pwr. con (uW) | 100 | --- |
+| --- | --- | --- |
 
 All for nominal load capacitance of 10pF.
 
