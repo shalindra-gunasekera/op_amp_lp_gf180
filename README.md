@@ -47,12 +47,12 @@ Likely that this image will be too small. The actual results use an ideal biasin
 ### Open Loop Gain
 Although not explicitly stated in the specs, a target open loop gain of 60dB (1000) was introduced in order to derive a target $g_m$ for the differential pair and common source output transistor. Taking the gradient of the voltage transfer characteristics (VTC), the open loop gain reached a maximum of approximately 800
 
-![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/Aol.png "Aol")
+![Aol](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/Aol.png "Aol")
 
 ### DC offset
 The input-refered DC voltage was determiend from the VTC, a horizontal blue line indicating $ \frac{V_{DD}}{2} $ . 
 
-![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/dc_transfer_with_offset.png "DC")
+![DC](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/dc_transfer_with_offset.png "DC")
 
 The input referred offset was found to be +15.83mV. This is suspected to be a result of combining the gmId method with square law sizing for the biasing transistors - though typical sizing guidelines to minimise systematic offset were used, the key transistors were chosen to work in weak-to-moderate inversion.
 
@@ -60,15 +60,16 @@ The input referred offset was found to be +15.83mV. This is suspected to be a re
 The test circuit has the device in a non inverting configuration for AC simulations, with variable gain of 101 (red), 11(blue), and 2 (orange).
 
 The magnitude response was promising until lower gains were reached. The peak for the low gain configuration is a typical signature of inadequate compensation, and is an indicator that the dominant pole does not pull the frequency response back far enough.
-![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/freq_init.png.png "mag")
+![mag](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/freq_init.png "mag")
 
 A phase response confirms the insufficient compensation for the lower gain configurations. The two higher gains bost amplifier phase margins of 50 degrees, while the lowest gain configuration hovers around 45 degrees.
-![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/phase_init.png.png "phase")
+![ph](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/phase_init.png "phase")
 
 **A note on compensation** - I accidently worked off the phase margin of the op amp opposed to the loop gain response. I also did realise at the time why a phase margin of 45 degrees was poor until after tapeout submission.
 
 ### Transient Demonstration
 A demonstration of the amplifier with a sinusoidal input and configured for a gain of 11. Appears to preserve sinusoid quite well, could be confirmed with distortion simulations.
+![ph](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/tran_sine_non_inv_Av11.png "phase")
 
 ## Appendix
 ### A - Useful Design Resources
