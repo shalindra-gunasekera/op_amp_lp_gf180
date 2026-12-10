@@ -41,7 +41,7 @@ This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on bias
 Simulations presented here are for the design submitted for tapeout. The performance metrics aren't great but they are workable. 
 
 ### Testbench
-Likely that this image will be too small. The test circuit has the device in a non inverting configuration for AC simulations, with variable gain of 101, 11, and 2. The actual results use an ideal biasing voltage rather than the beta multiplier subcircuit.
+Likely that this image will be too small. The actual results use an ideal biasing voltage rather than the beta multiplier subcircuit.
 ![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/op_beta_tb.png "Testbench")
 
 ### Open Loop Gain
@@ -57,8 +57,18 @@ The input-refered DC voltage was determiend from the VTC, a horizontal blue line
 The input referred offset was found to be +15.83mV. This is suspected to be a result of combining the gmId method with square law sizing for the biasing transistors - though typical sizing guidelines to minimise systematic offset were used, the key transistors were chosen to work in weak-to-moderate inversion.
 
 ### AC response
+The test circuit has the device in a non inverting configuration for AC simulations, with variable gain of 101 (red), 11(blue), and 2 (orange).
+
+The magnitude response was promising until lower gains were reached. The peak for the low gain configuration is a typical signature of inadequate compensation, and is an indicator that the dominant pole does not pull the frequency response back far enough.
+![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/freq_init.png.png "mag")
+
+A phase response confirms the insufficient compensation for the lower gain configurations. The two higher gains bost amplifier phase margins of 50 degrees, while the lowest gain configuration hovers around 45 degrees.
+![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/phase_init.png.png "phase")
+
+**A note on compensation** - I accidently worked off the phase margin of the op amp opposed to the loop gain response. I also did realise at the time why a phase margin of 45 degrees was poor until after tapeout submission.
 
 ### Transient Demonstration
+A demonstration of the amplifier with a sinusoidal input and configured for a gain of 11. Appears to preserve sinusoid quite well, could be confirmed with distortion simulations.
 
 ## Appendix
 ### A - Useful Design Resources
