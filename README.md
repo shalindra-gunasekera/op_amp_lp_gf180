@@ -71,6 +71,14 @@ A phase response confirms the insufficient compensation for the lower gain confi
 A demonstration of the amplifier with a sinusoidal input and configured for a gain of 11. Appears to preserve sinusoid quite well, could be confirmed with distortion simulations.
 ![ph](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/tran_sine_non_inv_Av11.png "phase")
 
+### Slew Rate Estimate
+An asymmetric slew rate is observed, likely related to the same design fault resulting in high systematic offset.
+![SR](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/SR.png "slew")
+The positive slew rate was found to be 0.556V/us and the negative slew rate was -8.8V/us, only the latter meeting spec.
+
+## Layout
+Part of the reason the design wasn't iterated to meet spec was the time it took to learn how to do layout. 
+
 ## Appendix
 ### A - Useful Design Resources
 
