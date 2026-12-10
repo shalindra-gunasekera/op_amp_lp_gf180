@@ -8,7 +8,7 @@ The aim of this project was to design a low power operational amplifier for tape
 2. Improved frequency metrics using the __[indirect compensation method](https://cmosedu.com/cmos1/bad_design/bad_design3/bad_design_3.htm)__ .
 3. Implement internal biasing, so the circuitry could bias itself from VDD.
 
-Due to lack of time, the biasing circuit was not layed out :(
+Due to lack of time, the biasing circuit was not layed out, and the base op amp design was not iterated upon :(
 
 ## Specs $^1$
 | Metric | Target | Simulation |
@@ -38,10 +38,27 @@ This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on bias
 ![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "Current Source")
 
 ## Simulation and Results
-Results coming soon, I promise I did simulation before layout.
+Simulations presented here are for the design submitted for tapeout. The performance metrics aren't great but they are workable. 
+
 ### Testbench
-Likely that this image will be too small...
+Likely that this image will be too small. The test circuit has the device in a non inverting configuration for AC simulations, with variable gain of 101, 11, and 2. The actual results use an ideal biasing voltage rather than the beta multiplier subcircuit.
 ![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/op_beta_tb.png "Testbench")
+
+### Open Loop Gain
+Although not explicitly stated in the specs, a target open loop gain of 60dB (1000) was introduced in order to derive a target $g_m$ for the differential pair and common source output transistor. Taking the gradient of the voltage transfer characteristics (VTC), the open loop gain reached a maximum of approximately 800
+
+![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/Aol.png "Aol")
+
+### DC offset
+The input-refered DC voltage was determiend from the VTC, a horizontal blue line indicating $ \frac{V_{DD}}{2} $ . 
+
+![tb](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/dc_transfer_with_offset.png "DC")
+
+The input referred offset was found to be +15.83mV. This is suspected to be a result of combining the gmId method with square law sizing for the biasing transistors - though typical sizing guidelines to minimise systematic offset were used, the key transistors were chosen to work in weak-to-moderate inversion.
+
+### AC response
+
+### Transient Demonstration
 
 ## Appendix
 ### A - Useful Design Resources
