@@ -130,8 +130,5 @@ For now just a list
 - R Baker' CMOS Circuit Design, Layout, and Simulation book and website, especially for exposure to indirect compensation, biasing strategies, and giving better context to the layouts seen in other resources.
 - IC Mask Design by Christopher Saint and Judy Saint. Provides useful layout techniques but need an analog book to give more context (e.g there are no explicit designs on foundational blocks like diff pairs, you'll need Baker for that). Otherwise a very wholesome book with much encouragement scattered along the way.
 
-### A - Layout Sketches
-Just some paper sketches of layout planning, to emphasis how important and useful of a step simple paper drawings are.
-
 ## Final Notes
 A detailed report of the design process will be released following submission of this project This readme is a bit of a rush job but will be updated eventually.
