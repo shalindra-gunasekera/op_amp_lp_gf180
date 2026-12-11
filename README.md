@@ -36,7 +36,7 @@ I am well aware that this ESD network is likely insufficient, but design of the 
 ![esd cell](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/esd_demo.png "ESD Network")
 
 ### Modified Beta Multiplier
-This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on biasing circuits. The $ \frac{W}{L} $ ratios were teaked until the target bias current was achived.
+This circuit is from chapter 20.1 of Baker's CMOS book, a great resource on biasing circuits. The $\frac{W}{L}$ ratios were teaked until the target bias current was achived.
 
 ![current source](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/beta_mul_SC_module.png "Current Source")
 
@@ -54,7 +54,7 @@ Although not explicitly stated in the specs, a target open loop gain of 60dB (10
 ![Aol](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/Aol.png "Aol")
 
 ### DC offset
-The input-refered DC voltage was determiend from the VTC, a horizontal blue line indicating $ \frac{V_{DD}}{2} $ . 
+The input-refered DC voltage was determiend from the VTC, a horizontal blue line indicating $\frac{V_{DD}}{2}$ . 
 
 ![DC](https://github.com/shalindra-gunasekera/op_amp_lp_gf180/blob/main/src/docs/dc_transfer_with_offset.png "DC")
 
